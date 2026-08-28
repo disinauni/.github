@@ -1,0 +1,51 @@
+<div align="center">
+
+  <img src="../assets/disinauni-icon.png" width="88" height="88" alt="disinauni logo" />
+
+  <h1>disinauni</h1>
+
+  <p><strong>Di manapun kita berada, harus selalu belajar agar bisa menikmati proses kehidupan dengan bijak.</strong></p>
+
+</div>
+
+---
+
+## Filosofi
+
+**Disinauni** berasal dari Bahasa Jawa — bentuk pasif dari *sinau* (belajar), kira-kira berarti "diajari" atau "dibelajarkan". Kami memaknainya sebagai singkatan:
+
+| | | |
+|:---:|:---|:---|
+| **DI** | Dimanapun berada | — belajar tidak terikat tempat, kelas, atau alat mahal |
+| **SINAU** | Tetap belajar | — proses yang tidak pernah selesai, sekecil apapun langkahnya |
+| **NI** | Nikmat urip | — menikmati proses kehidupan, bukan sekadar mengejar hasil |
+
+Prinsip inilah yang mendasari semua yang kami bangun: platform belajar coding yang gratis, terbuka, dan bisa diakses siapa saja tanpa hambatan — supaya belajar itu sendiri jadi sesuatu yang dinikmati, bukan dibebani.
+
+---
+
+## Proyek Kami
+
+Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan untuk siswa SMP & SMA — gratis selamanya, tanpa akun, tanpa iklan, langsung bisa dicoba di browser tanpa install apapun.
+
+| Proyek | Bahasa | Situs |
+|---|---|---|
+| [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.varnimyr.my.id](https://belajar-cpp.varnimyr.my.id) |
+| [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.varnimyr.my.id](https://belajar-python.varnimyr.my.id) |
+| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | — |
+| [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.varnimyr.my.id](https://belajar-golang.varnimyr.my.id) |
+| [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.varnimyr.my.id](https://belajar-rust.varnimyr.my.id) |
+
+Setiap situs dibangun dengan arsitektur yang sama (Astro + React + Tailwind, kurikulum bilingual ID/EN, kode dieksekusi langsung di browser), tapi kurikulumnya dirancang mengikuti idiom asli tiap bahasa — bukan sekadar terjemahan urutan materi dari satu situs ke situs lain.
+
+---
+
+## Kontribusi
+
+Laporan bug, koreksi materi, atau ide lesson baru selalu terbuka — buka issue di repo terkait, atau mulai diskusi lewat Issues masing-masing proyek.
+
+---
+
+<div align="center">
+  <sub>Dibuat dengan ❤️ untuk pelajar Indonesia</sub>
+</div>
