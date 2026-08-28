@@ -32,7 +32,7 @@ Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan unt
 |---|---|---|
 | [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.varnimyr.my.id](https://belajar-cpp.varnimyr.my.id) |
 | [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.varnimyr.my.id](https://belajar-python.varnimyr.my.id) |
-| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | — |
+| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.varnimyr.my.id](https://belajar-sql.varnimyr.my.id) |
 | [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.varnimyr.my.id](https://belajar-golang.varnimyr.my.id) |
 | [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.varnimyr.my.id](https://belajar-rust.varnimyr.my.id) |
 
