@@ -28,13 +28,13 @@ Prinsip inilah yang mendasari semua yang kami bangun: platform belajar coding ya
 
 Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan untuk siswa SMP & SMA — gratis selamanya, tanpa akun, tanpa iklan, langsung bisa dicoba di browser tanpa install apapun.
 
-| Proyek | Bahasa | Situs |
-|---|---|---|
-| [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.disinauni.my.id](https://belajar-cpp.disinauni.my.id) |
-| [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.disinauni.my.id](https://belajar-python.disinauni.my.id) |
-| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.disinauni.my.id](https://belajar-sql.disinauni.my.id) |
-| [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.disinauni.my.id](https://belajar-golang.disinauni.my.id) |
-| [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.disinauni.my.id](https://belajar-rust.disinauni.my.id) |
+| | Proyek | Bahasa | Situs |
+|---|---|---|---|
+| <img src="../assets/icons/belajar-cpp.svg" width="24" height="24" alt="" /> | [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.disinauni.my.id](https://belajar-cpp.disinauni.my.id) |
+| <img src="../assets/icons/belajar-python.svg" width="24" height="24" alt="" /> | [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.disinauni.my.id](https://belajar-python.disinauni.my.id) |
+| <img src="../assets/icons/belajar-sql.svg" width="24" height="24" alt="" /> | [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.disinauni.my.id](https://belajar-sql.disinauni.my.id) |
+| <img src="../assets/icons/belajar-golang.svg" width="24" height="24" alt="" /> | [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.disinauni.my.id](https://belajar-golang.disinauni.my.id) |
+| <img src="../assets/icons/belajar-rust.svg" width="24" height="24" alt="" /> | [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.disinauni.my.id](https://belajar-rust.disinauni.my.id) |
 
 Setiap situs dibangun dengan arsitektur yang sama (Astro + React + Tailwind, kurikulum bilingual ID/EN, kode dieksekusi langsung di browser), tapi kurikulumnya dirancang mengikuti idiom asli tiap bahasa — bukan sekadar terjemahan urutan materi dari satu situs ke situs lain.
 
