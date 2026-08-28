@@ -30,11 +30,11 @@ Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan unt
 
 | Proyek | Bahasa | Situs |
 |---|---|---|
-| [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.varnimyr.my.id](https://belajar-cpp.varnimyr.my.id) |
-| [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.varnimyr.my.id](https://belajar-python.varnimyr.my.id) |
-| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.varnimyr.my.id](https://belajar-sql.varnimyr.my.id) |
-| [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.varnimyr.my.id](https://belajar-golang.varnimyr.my.id) |
-| [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.varnimyr.my.id](https://belajar-rust.varnimyr.my.id) |
+| [belajar-cpp](https://github.com/disinauni/belajar-cpp) | C++ | [belajar-cpp.disinauni.my.id](https://belajar-cpp.disinauni.my.id) |
+| [belajar-python](https://github.com/disinauni/belajar-python) | Python | [belajar-python.disinauni.my.id](https://belajar-python.disinauni.my.id) |
+| [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.disinauni.my.id](https://belajar-sql.disinauni.my.id) |
+| [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.disinauni.my.id](https://belajar-golang.disinauni.my.id) |
+| [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.disinauni.my.id](https://belajar-rust.disinauni.my.id) |
 
 Setiap situs dibangun dengan arsitektur yang sama (Astro + React + Tailwind, kurikulum bilingual ID/EN, kode dieksekusi langsung di browser), tapi kurikulumnya dirancang mengikuti idiom asli tiap bahasa — bukan sekadar terjemahan urutan materi dari satu situs ke situs lain.
 
