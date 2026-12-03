@@ -20,13 +20,13 @@
 | **SINAU** | Tetap belajar | — proses yang tidak pernah selesai, sekecil apapun langkahnya |
 | **NI** | Nikmat urip | — menikmati proses kehidupan, bukan sekadar mengejar hasil |
 
-Prinsip inilah yang mendasari semua yang kami bangun: platform belajar coding yang gratis, terbuka, dan bisa diakses siapa saja tanpa hambatan — supaya belajar itu sendiri jadi sesuatu yang dinikmati, bukan dibebani.
+Prinsip inilah yang mendasari semua yang kami bangun: platform belajar pemrograman dan matematika yang gratis, terbuka, dan bisa diakses siapa saja tanpa hambatan — supaya belajar itu sendiri jadi sesuatu yang dinikmati, bukan dibebani.
 
 ---
 
 ## Proyek Kami
 
-Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan untuk siswa SMP & SMA — gratis selamanya, tanpa akun, tanpa iklan, langsung bisa dicoba di browser tanpa install apapun.
+Kumpulan situs belajar interaktif berbahasa Indonesia — situs pemrograman ditujukan untuk siswa SMP & SMA, sedangkan Belajar Matematika dimulai dari nol prasyarat dan terbuka untuk siapa saja tanpa syarat usia. Semuanya gratis selamanya, tanpa akun, tanpa iklan, langsung bisa dicoba di browser tanpa install apapun.
 
 | | Proyek | Bahasa | Situs |
 |---|---|---|---|
@@ -35,8 +35,9 @@ Kumpulan situs belajar pemrograman interaktif berbahasa Indonesia, ditujukan unt
 | <img src="../assets/icons/belajar-sql.svg" width="24" height="24" alt="" /> | [belajar-sql](https://github.com/disinauni/belajar-sql) | SQL | [belajar-sql.disinauni.my.id](https://belajar-sql.disinauni.my.id) |
 | <img src="../assets/icons/belajar-golang.svg" width="24" height="24" alt="" /> | [belajar-golang](https://github.com/disinauni/belajar-golang) | Go (Golang) | [belajar-golang.disinauni.my.id](https://belajar-golang.disinauni.my.id) |
 | <img src="../assets/icons/belajar-rust.svg" width="24" height="24" alt="" /> | [belajar-rust](https://github.com/disinauni/belajar-rust) | Rust | [belajar-rust.disinauni.my.id](https://belajar-rust.disinauni.my.id) |
+| <img src="../assets/icons/belajar-matematika.svg" width="24" height="24" alt="" /> | [belajar-matematika](https://github.com/disinauni/belajar-matematika) | Matematika (kombinatorika) | [belajar-matematika.disinauni.my.id](https://belajar-matematika.disinauni.my.id) |
 
-Setiap situs dibangun dengan arsitektur yang sama (Astro + React + Tailwind, kurikulum bilingual ID/EN, kode dieksekusi langsung di browser), tapi kurikulumnya dirancang mengikuti idiom asli tiap bahasa — bukan sekadar terjemahan urutan materi dari satu situs ke situs lain.
+Setiap situs dibangun dengan arsitektur yang sama (Astro + React + Tailwind, kurikulum bilingual ID/EN, kode dieksekusi langsung di browser), tapi kurikulumnya dirancang mengikuti idiom asli tiap bahasa — bukan sekadar terjemahan urutan materi dari satu situs ke situs lain. Belajar Matematika memakai kerangka yang sama, tapi latihannya berupa peraga interaktif (bukan eksekusi kode) dan urutan materinya mengikuti graf prasyarat konsep, bukan kurikulum sekolah.
 
 ---
 
